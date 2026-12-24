@@ -6,12 +6,18 @@ TEMPLATE = """def process_raw_input(raw_input: str, is_test_input: bool):
     return raw_input.strip().split('\\n')
 
 
-def part1(input):
+def _part1(input):
     pass
 
 
-def part2(input):
+def _part2(input):
     pass
+
+
+def solve(input):
+    yield _part1(input)
+    yield _part2(input)
+
 """
 
 

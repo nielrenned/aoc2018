@@ -5,7 +5,7 @@ def process_raw_input(raw_input: str, _):
     return raw_input.strip().split('\n')
 
 
-def part1(input):
+def _part1(input):
     contains_two   = 0
     contains_three = 0
     for s in input:
@@ -15,7 +15,7 @@ def part1(input):
     return contains_two * contains_three
 
 
-def part2(input):
+def _part2(input):
     for id1, id2 in combinations(input, 2):
         diff = None
         for j in range(len(id1)):
@@ -26,3 +26,6 @@ def part2(input):
             break
     return id1[:diff] + id1[diff+1:]
 
+def solve(input):
+    yield _part1(input)
+    yield _part2(input)
